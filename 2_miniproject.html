@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1. User Input
+let number = prompt("Enter a positive number:");
+
+// Convert input to number
+number = parseInt(number);
+
+// Validate input
+if (isNaN(number) || number < 0) {
+    console.log("Please enter a valid positive number.");
+} else {
+    let sum = 0;
+
+    // 2 & 3. Digit Extraction and Summation Process
+    while (number > 0) {
+        let digit = number % 10;   // Extract last digit
+        sum += digit;              // Add to sum
+        number = Math.floor(number / 10); // Remove last digit
+    }
+
+    // 4. Output Display
+    console.log("Sum of digits is:", sum);
+}
+    </script>
+    
+</body>
+</html>
+
+
+
